@@ -1,8 +1,8 @@
-name: build
+﻿name: build
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
     tags: ['v*']
   pull_request:
   workflow_dispatch:
@@ -42,3 +42,4 @@ jobs:
         with:
           files: MicShield-portable.zip
           generate_release_notes: true
+
