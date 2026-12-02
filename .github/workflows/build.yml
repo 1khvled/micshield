@@ -1,8 +1,5 @@
 ﻿name: build
 
-permissions:
-  contents: write
-
 on:
   push:
     branches: [main, master]
@@ -10,12 +7,12 @@ on:
   pull_request:
   workflow_dispatch:
 
-jobs:
-  windows:
-    runs-permissions:
+permissions:
   contents: write
 
-on: windows-latest
+jobs:
+  windows:
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -48,5 +45,3 @@ on: windows-latest
         with:
           files: MicShield-portable.zip
           generate_release_notes: true
-
-
