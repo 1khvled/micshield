@@ -1,0 +1,21 @@
+[package]
+name = "micshield"
+version = "1.0.0"
+edition = "2021"
+description = "A macOS-style control surface for the Equalizer APO microphone chain"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/1khvled/micshield"
+readme = "README.md"
+authors = ["1khvled"]
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+cpal = "0.18"
+
+[build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 2
+lto = false
+strip = true
