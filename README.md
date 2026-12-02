@@ -1,4 +1,4 @@
-# Mic Shield
+﻿# Mic Shield
 
 **A macOS-style control surface for the Equalizer APO microphone chain on Windows.**
 
@@ -6,6 +6,8 @@ Clean keyboard clicks, fans and room noise out of your mic for League, Discord,
 OBS and anything else - and actually see how much noise is being removed.
 
 ![Mic Shield](docs/screenshots/protection.png)
+
+[Watch the 22-second promo](docs/promo/mic-shield-promo.mp4)
 
 ## Why
 
@@ -114,3 +116,4 @@ The Setup page has a **Grant** button that runs this via UAC.
 GPL-3.0-or-later. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Not affiliated with Equalizer APO, RNNoise or DeepFilterNet.
+
